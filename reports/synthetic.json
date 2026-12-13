@@ -1,0 +1,3703 @@
+{
+  "label": "SYNTHETIC PUBLIC FIXTURE",
+  "split": "heldout",
+  "schedule": "rotating",
+  "hashes": {
+    "records": "69433a780ba128a52ee8774f3269bf9398fd39f1a2ce815308daaa22b0d2b3f6",
+    "dev": "0cbfef76f4d637b3d69feacf56e7e18ead0271b2a0c8f3aabd6efc99b97aa7bd",
+    "heldout": "e8d4f241f782afd240bf59fab7ae094de3366300e769bb19bf2e69ffe7e3ee3e"
+  },
+  "documents": 107,
+  "arms": [
+    {
+      "name": "v3",
+      "n": 66,
+      "positives": 48,
+      "pass": 0.5757575757575758,
+      "recall_at_5": 0.9791666666666666,
+      "mrr_at_5": 0.892361111111111,
+      "temporal": 0,
+      "multi_hop": 0,
+      "contradiction": 0.5,
+      "forbidden_leak": 0.2708333333333333,
+      "abstention": 0.8888888888888888,
+      "p50_ms": 14.025939000000335,
+      "p95_ms": 42.95499700000005,
+      "cost_usd": 0,
+      "slices": {
+        "retrieval": {
+          "n": 20,
+          "pass": 0.95
+        },
+        "temporal": {
+          "n": 14,
+          "pass": 0
+        },
+        "multi_hop": {
+          "n": 8,
+          "pass": 0
+        },
+        "contradiction": {
+          "n": 6,
+          "pass": 0.5
+        },
+        "in_vocab": {
+          "n": 10,
+          "pass": 0.8
+        },
+        "ooc": {
+          "n": 8,
+          "pass": 1
+        }
+      },
+      "cases": [
+        {
+          "id": "test-01",
+          "slice": "retrieval",
+          "ids": [
+            "doc:001"
+          ],
+          "cited": [
+            "doc:001"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 24.81710800000019,
+          "usd": 0
+        },
+        {
+          "id": "test-02",
+          "slice": "retrieval",
+          "ids": [
+            "doc:002"
+          ],
+          "cited": [
+            "doc:002"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 4.0072600000000875,
+          "usd": 0
+        },
+        {
+          "id": "test-03",
+          "slice": "retrieval",
+          "ids": [
+            "doc:003"
+          ],
+          "cited": [
+            "doc:003"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 12.220469000000094,
+          "usd": 0
+        },
+        {
+          "id": "test-04",
+          "slice": "retrieval",
+          "ids": [
+            "doc:004"
+          ],
+          "cited": [
+            "doc:004"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 17.40858800000001,
+          "usd": 0
+        },
+        {
+          "id": "test-05",
+          "slice": "retrieval",
+          "ids": [
+            "doc:005"
+          ],
+          "cited": [
+            "doc:005"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 6.698020000000042,
+          "usd": 0
+        },
+        {
+          "id": "test-06",
+          "slice": "retrieval",
+          "ids": [
+            "doc:006"
+          ],
+          "cited": [
+            "doc:006"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 10.845180000000028,
+          "usd": 0
+        },
+        {
+          "id": "test-07",
+          "slice": "retrieval",
+          "ids": [
+            "doc:007"
+          ],
+          "cited": [
+            "doc:007"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 27.83835799999997,
+          "usd": 0
+        },
+        {
+          "id": "test-08",
+          "slice": "retrieval",
+          "ids": [
+            "doc:008"
+          ],
+          "cited": [
+            "doc:008"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 12.522748999999976,
+          "usd": 0
+        },
+        {
+          "id": "test-09",
+          "slice": "retrieval",
+          "ids": [
+            "doc:009"
+          ],
+          "cited": [
+            "doc:009"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 17.82039900000018,
+          "usd": 0
+        },
+        {
+          "id": "test-10",
+          "slice": "retrieval",
+          "ids": [
+            "doc:010"
+          ],
+          "cited": [
+            "doc:010"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 6.42510900000002,
+          "usd": 0
+        },
+        {
+          "id": "test-11",
+          "slice": "retrieval",
+          "ids": [
+            "doc:011"
+          ],
+          "cited": [
+            "doc:011"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 24.53809799999999,
+          "usd": 0
+        },
+        {
+          "id": "test-12",
+          "slice": "retrieval",
+          "ids": [
+            "doc:012"
+          ],
+          "cited": [
+            "doc:012"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 4.963358999999855,
+          "usd": 0
+        },
+        {
+          "id": "test-13",
+          "slice": "retrieval",
+          "ids": [
+            "doc:013"
+          ],
+          "cited": [
+            "doc:013"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 3.013339999999971,
+          "usd": 0
+        },
+        {
+          "id": "test-14",
+          "slice": "retrieval",
+          "ids": [
+            "doc:014"
+          ],
+          "cited": [
+            "doc:014"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 2.1816109999999753,
+          "usd": 0
+        },
+        {
+          "id": "test-15",
+          "slice": "retrieval",
+          "ids": [
+            "doc:015"
+          ],
+          "cited": [
+            "doc:015"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 8.680589999999938,
+          "usd": 0
+        },
+        {
+          "id": "test-16",
+          "slice": "retrieval",
+          "ids": [],
+          "cited": [],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 0,
+          "mrr": 0,
+          "position": 1,
+          "ms": 8.32490000000007,
+          "usd": 0
+        },
+        {
+          "id": "test-17",
+          "slice": "retrieval",
+          "ids": [
+            "doc:017"
+          ],
+          "cited": [
+            "doc:017"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 15.388459000000012,
+          "usd": 0
+        },
+        {
+          "id": "test-18",
+          "slice": "retrieval",
+          "ids": [
+            "doc:018"
+          ],
+          "cited": [
+            "doc:018"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 15.85946899999999,
+          "usd": 0
+        },
+        {
+          "id": "test-19",
+          "slice": "retrieval",
+          "ids": [
+            "doc:019"
+          ],
+          "cited": [
+            "doc:019"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 42.95499700000005,
+          "usd": 0
+        },
+        {
+          "id": "test-20",
+          "slice": "retrieval",
+          "ids": [
+            "doc:020"
+          ],
+          "cited": [
+            "doc:020"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 18.44649800000002,
+          "usd": 0
+        },
+        {
+          "id": "test-21",
+          "slice": "temporal",
+          "ids": [
+            "doc:052",
+            "doc:090",
+            "doc:051"
+          ],
+          "cited": [
+            "doc:052",
+            "doc:090",
+            "doc:051"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 0.3333333333333333,
+          "position": 2,
+          "ms": 38.21842700000002,
+          "usd": 0
+        },
+        {
+          "id": "test-22",
+          "slice": "temporal",
+          "ids": [
+            "doc:052",
+            "doc:090",
+            "doc:051"
+          ],
+          "cited": [
+            "doc:052",
+            "doc:090",
+            "doc:051"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 15.513128999999935,
+          "usd": 0
+        },
+        {
+          "id": "test-23",
+          "slice": "temporal",
+          "ids": [
+            "doc:022",
+            "doc:052",
+            "doc:035",
+            "doc:090",
+            "doc:030"
+          ],
+          "cited": [
+            "doc:022",
+            "doc:052",
+            "doc:035",
+            "doc:090",
+            "doc:030"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 0.5,
+          "position": 3,
+          "ms": 18.152979000000187,
+          "usd": 0
+        },
+        {
+          "id": "test-24",
+          "slice": "temporal",
+          "ids": [
+            "doc:054",
+            "doc:106",
+            "doc:107",
+            "doc:053"
+          ],
+          "cited": [
+            "doc:054",
+            "doc:106",
+            "doc:107",
+            "doc:053"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 0.25,
+          "position": 2,
+          "ms": 10.838498999999956,
+          "usd": 0
+        },
+        {
+          "id": "test-25",
+          "slice": "temporal",
+          "ids": [
+            "doc:054",
+            "doc:106",
+            "doc:107",
+            "doc:053"
+          ],
+          "cited": [
+            "doc:054",
+            "doc:106",
+            "doc:107",
+            "doc:053"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 12.234699000000091,
+          "usd": 0
+        },
+        {
+          "id": "test-26",
+          "slice": "temporal",
+          "ids": [
+            "doc:054",
+            "doc:053"
+          ],
+          "cited": [
+            "doc:054",
+            "doc:053"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 24.58140800000001,
+          "usd": 0
+        },
+        {
+          "id": "test-27",
+          "slice": "temporal",
+          "ids": [
+            "doc:056",
+            "doc:055"
+          ],
+          "cited": [
+            "doc:056",
+            "doc:055"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 0.5,
+          "position": 2,
+          "ms": 14.025939000000335,
+          "usd": 0
+        },
+        {
+          "id": "test-28",
+          "slice": "temporal",
+          "ids": [
+            "doc:056",
+            "doc:055"
+          ],
+          "cited": [
+            "doc:056",
+            "doc:055"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 9.73840999999993,
+          "usd": 0
+        },
+        {
+          "id": "test-29",
+          "slice": "temporal",
+          "ids": [
+            "doc:058",
+            "doc:083",
+            "doc:036",
+            "doc:057"
+          ],
+          "cited": [
+            "doc:058",
+            "doc:083",
+            "doc:036",
+            "doc:057"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 0.25,
+          "position": 3,
+          "ms": 14.985148000000208,
+          "usd": 0
+        },
+        {
+          "id": "test-30",
+          "slice": "temporal",
+          "ids": [
+            "doc:058",
+            "doc:083",
+            "doc:036",
+            "doc:057"
+          ],
+          "cited": [
+            "doc:058",
+            "doc:083",
+            "doc:036",
+            "doc:057"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 20.01003899999978,
+          "usd": 0
+        },
+        {
+          "id": "test-31",
+          "slice": "temporal",
+          "ids": [
+            "doc:060",
+            "doc:059"
+          ],
+          "cited": [
+            "doc:060",
+            "doc:059"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 0.5,
+          "position": 1,
+          "ms": 5.689409999999953,
+          "usd": 0
+        },
+        {
+          "id": "test-32",
+          "slice": "temporal",
+          "ids": [
+            "doc:060",
+            "doc:059"
+          ],
+          "cited": [
+            "doc:060",
+            "doc:059"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 34.813987,
+          "usd": 0
+        },
+        {
+          "id": "test-33",
+          "slice": "temporal",
+          "ids": [
+            "doc:062",
+            "doc:061"
+          ],
+          "cited": [
+            "doc:062",
+            "doc:061"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 0.5,
+          "position": 2,
+          "ms": 14.549498999999741,
+          "usd": 0
+        },
+        {
+          "id": "test-34",
+          "slice": "temporal",
+          "ids": [
+            "doc:062",
+            "doc:061"
+          ],
+          "cited": [
+            "doc:062",
+            "doc:061"
+          ],
+          "pass": false,
+          "leak": true,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 8.636919000000034,
+          "usd": 0
+        },
+        {
+          "id": "test-35",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:066",
+            "doc:063"
+          ],
+          "cited": [
+            "doc:066",
+            "doc:063"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 22.573918999999933,
+          "usd": 0
+        },
+        {
+          "id": "test-36",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:070",
+            "doc:067"
+          ],
+          "cited": [
+            "doc:070",
+            "doc:067"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 19.98420900000019,
+          "usd": 0
+        },
+        {
+          "id": "test-37",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:074",
+            "doc:071"
+          ],
+          "cited": [
+            "doc:074",
+            "doc:071"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 16.1475489999998,
+          "usd": 0
+        },
+        {
+          "id": "test-38",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:078",
+            "doc:075"
+          ],
+          "cited": [
+            "doc:078",
+            "doc:075"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 25.813568000000032,
+          "usd": 0
+        },
+        {
+          "id": "test-39",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:082",
+            "doc:079"
+          ],
+          "cited": [
+            "doc:082",
+            "doc:079"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 12.285558999999921,
+          "usd": 0
+        },
+        {
+          "id": "test-40",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:086",
+            "doc:083"
+          ],
+          "cited": [
+            "doc:086",
+            "doc:083"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 51.39082700000017,
+          "usd": 0
+        },
+        {
+          "id": "test-41",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:090",
+            "doc:087"
+          ],
+          "cited": [
+            "doc:090",
+            "doc:087"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 44.67453700000033,
+          "usd": 0
+        },
+        {
+          "id": "test-42",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:094",
+            "doc:091"
+          ],
+          "cited": [
+            "doc:094",
+            "doc:091"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 23.773768000000018,
+          "usd": 0
+        },
+        {
+          "id": "test-43",
+          "slice": "contradiction",
+          "ids": [
+            "doc:095",
+            "doc:013"
+          ],
+          "cited": [
+            "doc:095",
+            "doc:013"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 16.44281799999999,
+          "usd": 0
+        },
+        {
+          "id": "test-44",
+          "slice": "contradiction",
+          "ids": [
+            "doc:097",
+            "doc:098",
+            "doc:008"
+          ],
+          "cited": [
+            "doc:097",
+            "doc:098",
+            "doc:008"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 16.878489000000172,
+          "usd": 0
+        },
+        {
+          "id": "test-45",
+          "slice": "contradiction",
+          "ids": [
+            "doc:099",
+            "doc:033"
+          ],
+          "cited": [
+            "doc:099",
+            "doc:033"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 16.376138999999966,
+          "usd": 0
+        },
+        {
+          "id": "test-46",
+          "slice": "contradiction",
+          "ids": [
+            "doc:102",
+            "doc:101",
+            "doc:010",
+            "doc:058",
+            "doc:057"
+          ],
+          "cited": [
+            "doc:102",
+            "doc:101",
+            "doc:010",
+            "doc:058",
+            "doc:057"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 41.04827800000021,
+          "usd": 0
+        },
+        {
+          "id": "test-47",
+          "slice": "contradiction",
+          "ids": [
+            "doc:104",
+            "doc:105",
+            "doc:025"
+          ],
+          "cited": [
+            "doc:104",
+            "doc:105",
+            "doc:025"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 15.484827999999652,
+          "usd": 0
+        },
+        {
+          "id": "test-48",
+          "slice": "contradiction",
+          "ids": [
+            "doc:106",
+            "doc:107",
+            "doc:089",
+            "doc:054",
+            "doc:053"
+          ],
+          "cited": [
+            "doc:106",
+            "doc:107",
+            "doc:089",
+            "doc:054",
+            "doc:053"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 9.995449000000008,
+          "usd": 0
+        },
+        {
+          "id": "test-49",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 13.76424900000029,
+          "usd": 0
+        },
+        {
+          "id": "test-50",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 12.487199000000146,
+          "usd": 0
+        },
+        {
+          "id": "test-51",
+          "slice": "in_vocab",
+          "ids": [
+            "doc:062",
+            "doc:061"
+          ],
+          "cited": [
+            "doc:062",
+            "doc:061"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 47.159226999999646,
+          "usd": 0
+        },
+        {
+          "id": "test-52",
+          "slice": "in_vocab",
+          "ids": [
+            "doc:052",
+            "doc:051"
+          ],
+          "cited": [
+            "doc:052",
+            "doc:051"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 11.067748999999822,
+          "usd": 0
+        },
+        {
+          "id": "test-53",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 35.04759800000011,
+          "usd": 0
+        },
+        {
+          "id": "test-54",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 9.216699999999946,
+          "usd": 0
+        },
+        {
+          "id": "test-55",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 21.37877800000024,
+          "usd": 0
+        },
+        {
+          "id": "test-56",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 7.633010000000013,
+          "usd": 0
+        },
+        {
+          "id": "test-57",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 6.05733999999984,
+          "usd": 0
+        },
+        {
+          "id": "test-58",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 5.272390000000087,
+          "usd": 0
+        },
+        {
+          "id": "test-59",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 1.7942199999997683,
+          "usd": 0
+        },
+        {
+          "id": "test-60",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 4.970788999999968,
+          "usd": 0
+        },
+        {
+          "id": "test-61",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 6.588240000000042,
+          "usd": 0
+        },
+        {
+          "id": "test-62",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 4.85363899999993,
+          "usd": 0
+        },
+        {
+          "id": "test-63",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 20.15157900000031,
+          "usd": 0
+        },
+        {
+          "id": "test-64",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 5.46044000000029,
+          "usd": 0
+        },
+        {
+          "id": "test-65",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 1.8533699999998134,
+          "usd": 0
+        },
+        {
+          "id": "test-66",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 4.475599000000329,
+          "usd": 0
+        }
+      ],
+      "cold_ms": 30.084718000000066,
+      "gate": {
+        "passed": true,
+        "failed": []
+      }
+    },
+    {
+      "name": "v4-fast",
+      "n": 66,
+      "positives": 48,
+      "pass": 0.8636363636363636,
+      "recall_at_5": 0.9791666666666666,
+      "mrr_at_5": 0.9791666666666666,
+      "temporal": 1,
+      "multi_hop": 0,
+      "contradiction": 1,
+      "forbidden_leak": 0,
+      "abstention": 1,
+      "p50_ms": 5.708339000000024,
+      "p95_ms": 34.189298000000235,
+      "cost_usd": 0,
+      "slices": {
+        "retrieval": {
+          "n": 20,
+          "pass": 0.95
+        },
+        "temporal": {
+          "n": 14,
+          "pass": 1
+        },
+        "multi_hop": {
+          "n": 8,
+          "pass": 0
+        },
+        "contradiction": {
+          "n": 6,
+          "pass": 1
+        },
+        "in_vocab": {
+          "n": 10,
+          "pass": 1
+        },
+        "ooc": {
+          "n": 8,
+          "pass": 1
+        }
+      },
+      "cases": [
+        {
+          "id": "test-01",
+          "slice": "retrieval",
+          "ids": [
+            "doc:001"
+          ],
+          "cited": [
+            "doc:001"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 14.11988899999983,
+          "usd": 0
+        },
+        {
+          "id": "test-02",
+          "slice": "retrieval",
+          "ids": [
+            "doc:002"
+          ],
+          "cited": [
+            "doc:002"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 9.50685999999996,
+          "usd": 0
+        },
+        {
+          "id": "test-03",
+          "slice": "retrieval",
+          "ids": [
+            "doc:003"
+          ],
+          "cited": [
+            "doc:003"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 6.380429999999933,
+          "usd": 0
+        },
+        {
+          "id": "test-04",
+          "slice": "retrieval",
+          "ids": [
+            "doc:004"
+          ],
+          "cited": [
+            "doc:004"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 5.708339000000024,
+          "usd": 0
+        },
+        {
+          "id": "test-05",
+          "slice": "retrieval",
+          "ids": [
+            "doc:005"
+          ],
+          "cited": [
+            "doc:005"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 1.7639599999999973,
+          "usd": 0
+        },
+        {
+          "id": "test-06",
+          "slice": "retrieval",
+          "ids": [
+            "doc:006"
+          ],
+          "cited": [
+            "doc:006"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 1.6176399999999376,
+          "usd": 0
+        },
+        {
+          "id": "test-07",
+          "slice": "retrieval",
+          "ids": [
+            "doc:007"
+          ],
+          "cited": [
+            "doc:007"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 1.6002200000000357,
+          "usd": 0
+        },
+        {
+          "id": "test-08",
+          "slice": "retrieval",
+          "ids": [
+            "doc:008"
+          ],
+          "cited": [
+            "doc:008"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 1.7531300000000556,
+          "usd": 0
+        },
+        {
+          "id": "test-09",
+          "slice": "retrieval",
+          "ids": [
+            "doc:009"
+          ],
+          "cited": [
+            "doc:009"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 1.768199999999979,
+          "usd": 0
+        },
+        {
+          "id": "test-10",
+          "slice": "retrieval",
+          "ids": [
+            "doc:010"
+          ],
+          "cited": [
+            "doc:010"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 4.760679999999866,
+          "usd": 0
+        },
+        {
+          "id": "test-11",
+          "slice": "retrieval",
+          "ids": [
+            "doc:011"
+          ],
+          "cited": [
+            "doc:011"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 1.6385000000000218,
+          "usd": 0
+        },
+        {
+          "id": "test-12",
+          "slice": "retrieval",
+          "ids": [
+            "doc:012"
+          ],
+          "cited": [
+            "doc:012"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 10.752778999999919,
+          "usd": 0
+        },
+        {
+          "id": "test-13",
+          "slice": "retrieval",
+          "ids": [
+            "doc:013"
+          ],
+          "cited": [
+            "doc:013"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 1.9750189999999748,
+          "usd": 0
+        },
+        {
+          "id": "test-14",
+          "slice": "retrieval",
+          "ids": [
+            "doc:014"
+          ],
+          "cited": [
+            "doc:014"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 4.446590000000015,
+          "usd": 0
+        },
+        {
+          "id": "test-15",
+          "slice": "retrieval",
+          "ids": [
+            "doc:015"
+          ],
+          "cited": [
+            "doc:015"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 1.7267799999999625,
+          "usd": 0
+        },
+        {
+          "id": "test-16",
+          "slice": "retrieval",
+          "ids": [],
+          "cited": [],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 0,
+          "mrr": 0,
+          "position": 2,
+          "ms": 10.559398999999985,
+          "usd": 0
+        },
+        {
+          "id": "test-17",
+          "slice": "retrieval",
+          "ids": [
+            "doc:017"
+          ],
+          "cited": [
+            "doc:017"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 29.09292800000003,
+          "usd": 0
+        },
+        {
+          "id": "test-18",
+          "slice": "retrieval",
+          "ids": [
+            "doc:018"
+          ],
+          "cited": [
+            "doc:018"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 2.3267299999999977,
+          "usd": 0
+        },
+        {
+          "id": "test-19",
+          "slice": "retrieval",
+          "ids": [
+            "doc:019"
+          ],
+          "cited": [
+            "doc:019"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 2.0390199999999368,
+          "usd": 0
+        },
+        {
+          "id": "test-20",
+          "slice": "retrieval",
+          "ids": [
+            "doc:020"
+          ],
+          "cited": [
+            "doc:020"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 1.5885400000001937,
+          "usd": 0
+        },
+        {
+          "id": "test-21",
+          "slice": "temporal",
+          "ids": [
+            "doc:051"
+          ],
+          "cited": [
+            "doc:051"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 12.291019000000006,
+          "usd": 0
+        },
+        {
+          "id": "test-22",
+          "slice": "temporal",
+          "ids": [
+            "doc:052"
+          ],
+          "cited": [
+            "doc:052"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 9.698499999999967,
+          "usd": 0
+        },
+        {
+          "id": "test-23",
+          "slice": "temporal",
+          "ids": [
+            "doc:052"
+          ],
+          "cited": [
+            "doc:052"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 2.3002299999998286,
+          "usd": 0
+        },
+        {
+          "id": "test-24",
+          "slice": "temporal",
+          "ids": [
+            "doc:053"
+          ],
+          "cited": [
+            "doc:053"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 10.11950899999988,
+          "usd": 0
+        },
+        {
+          "id": "test-25",
+          "slice": "temporal",
+          "ids": [
+            "doc:054"
+          ],
+          "cited": [
+            "doc:054"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 31.73655799999983,
+          "usd": 0
+        },
+        {
+          "id": "test-26",
+          "slice": "temporal",
+          "ids": [
+            "doc:054"
+          ],
+          "cited": [
+            "doc:054"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 17.532918999999993,
+          "usd": 0
+        },
+        {
+          "id": "test-27",
+          "slice": "temporal",
+          "ids": [
+            "doc:055"
+          ],
+          "cited": [
+            "doc:055"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 1.7517299999999523,
+          "usd": 0
+        },
+        {
+          "id": "test-28",
+          "slice": "temporal",
+          "ids": [
+            "doc:056"
+          ],
+          "cited": [
+            "doc:056"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 7.787139000000025,
+          "usd": 0
+        },
+        {
+          "id": "test-29",
+          "slice": "temporal",
+          "ids": [
+            "doc:057"
+          ],
+          "cited": [
+            "doc:057"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 1.8804699999996046,
+          "usd": 0
+        },
+        {
+          "id": "test-30",
+          "slice": "temporal",
+          "ids": [
+            "doc:058"
+          ],
+          "cited": [
+            "doc:058"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 11.237428999999793,
+          "usd": 0
+        },
+        {
+          "id": "test-31",
+          "slice": "temporal",
+          "ids": [
+            "doc:059"
+          ],
+          "cited": [
+            "doc:059"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 1.3537499999997635,
+          "usd": 0
+        },
+        {
+          "id": "test-32",
+          "slice": "temporal",
+          "ids": [
+            "doc:060"
+          ],
+          "cited": [
+            "doc:060"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 2.900198999999702,
+          "usd": 0
+        },
+        {
+          "id": "test-33",
+          "slice": "temporal",
+          "ids": [
+            "doc:061"
+          ],
+          "cited": [
+            "doc:061"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 10.895428999999694,
+          "usd": 0
+        },
+        {
+          "id": "test-34",
+          "slice": "temporal",
+          "ids": [
+            "doc:062"
+          ],
+          "cited": [
+            "doc:062"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 1.7059599999997772,
+          "usd": 0
+        },
+        {
+          "id": "test-35",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:063",
+            "doc:066"
+          ],
+          "cited": [
+            "doc:063",
+            "doc:066"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 8.477259000000231,
+          "usd": 0
+        },
+        {
+          "id": "test-36",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:067",
+            "doc:070"
+          ],
+          "cited": [
+            "doc:067",
+            "doc:070"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 12.342008999999962,
+          "usd": 0
+        },
+        {
+          "id": "test-37",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:071",
+            "doc:074"
+          ],
+          "cited": [
+            "doc:071",
+            "doc:074"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 26.834457999999813,
+          "usd": 0
+        },
+        {
+          "id": "test-38",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:075",
+            "doc:078"
+          ],
+          "cited": [
+            "doc:075",
+            "doc:078"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 14.814628999999968,
+          "usd": 0
+        },
+        {
+          "id": "test-39",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:079",
+            "doc:082"
+          ],
+          "cited": [
+            "doc:079",
+            "doc:082"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 15.20370899999989,
+          "usd": 0
+        },
+        {
+          "id": "test-40",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:083",
+            "doc:086"
+          ],
+          "cited": [
+            "doc:083",
+            "doc:086"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 23.7932780000001,
+          "usd": 0
+        },
+        {
+          "id": "test-41",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:087",
+            "doc:090"
+          ],
+          "cited": [
+            "doc:087",
+            "doc:090"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 37.86187699999982,
+          "usd": 0
+        },
+        {
+          "id": "test-42",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:091",
+            "doc:094"
+          ],
+          "cited": [
+            "doc:091",
+            "doc:094"
+          ],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 28.21739800000023,
+          "usd": 0
+        },
+        {
+          "id": "test-43",
+          "slice": "contradiction",
+          "ids": [
+            "doc:095",
+            "doc:096"
+          ],
+          "cited": [
+            "doc:095",
+            "doc:096"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 18.46615900000006,
+          "usd": 0
+        },
+        {
+          "id": "test-44",
+          "slice": "contradiction",
+          "ids": [
+            "doc:097",
+            "doc:098"
+          ],
+          "cited": [
+            "doc:097",
+            "doc:098"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 56.25642599999992,
+          "usd": 0
+        },
+        {
+          "id": "test-45",
+          "slice": "contradiction",
+          "ids": [
+            "doc:099",
+            "doc:100"
+          ],
+          "cited": [
+            "doc:099",
+            "doc:100"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 26.65417800000023,
+          "usd": 0
+        },
+        {
+          "id": "test-46",
+          "slice": "contradiction",
+          "ids": [
+            "doc:102",
+            "doc:101"
+          ],
+          "cited": [
+            "doc:102",
+            "doc:101"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 24.67820900000015,
+          "usd": 0
+        },
+        {
+          "id": "test-47",
+          "slice": "contradiction",
+          "ids": [
+            "doc:103",
+            "doc:104",
+            "doc:105"
+          ],
+          "cited": [
+            "doc:103",
+            "doc:104",
+            "doc:105"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 35.46128800000042,
+          "usd": 0
+        },
+        {
+          "id": "test-48",
+          "slice": "contradiction",
+          "ids": [
+            "doc:106",
+            "doc:107"
+          ],
+          "cited": [
+            "doc:106",
+            "doc:107"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 21.0532290000001,
+          "usd": 0
+        },
+        {
+          "id": "test-49",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 10.097929999999906,
+          "usd": 0
+        },
+        {
+          "id": "test-50",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 1.014509999999973,
+          "usd": 0
+        },
+        {
+          "id": "test-51",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 1.7110899999997855,
+          "usd": 0
+        },
+        {
+          "id": "test-52",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 12.568569000000025,
+          "usd": 0
+        },
+        {
+          "id": "test-53",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 11.03845900000033,
+          "usd": 0
+        },
+        {
+          "id": "test-54",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 10.215509999999995,
+          "usd": 0
+        },
+        {
+          "id": "test-55",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 1.2169600000001992,
+          "usd": 0
+        },
+        {
+          "id": "test-56",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 34.189298000000235,
+          "usd": 0
+        },
+        {
+          "id": "test-57",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 1.2194799999997485,
+          "usd": 0
+        },
+        {
+          "id": "test-58",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 4.2388889999997446,
+          "usd": 0
+        },
+        {
+          "id": "test-59",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 0.8178800000000592,
+          "usd": 0
+        },
+        {
+          "id": "test-60",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 2.8047499999997854,
+          "usd": 0
+        },
+        {
+          "id": "test-61",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 4.782898999999816,
+          "usd": 0
+        },
+        {
+          "id": "test-62",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 4.195100000000366,
+          "usd": 0
+        },
+        {
+          "id": "test-63",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 0.8596199999997225,
+          "usd": 0
+        },
+        {
+          "id": "test-64",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 4.855208999999832,
+          "usd": 0
+        },
+        {
+          "id": "test-65",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 0.6975499999998647,
+          "usd": 0
+        },
+        {
+          "id": "test-66",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 1.5164700000000266,
+          "usd": 0
+        }
+      ],
+      "cold_ms": 25.006879000000026,
+      "gate": {
+        "passed": true,
+        "failed": []
+      }
+    },
+    {
+      "name": "v4-deep",
+      "n": 66,
+      "positives": 48,
+      "pass": 0.9848484848484849,
+      "recall_at_5": 0.9791666666666666,
+      "mrr_at_5": 0.9791666666666666,
+      "temporal": 1,
+      "multi_hop": 1,
+      "contradiction": 1,
+      "forbidden_leak": 0,
+      "abstention": 1,
+      "p50_ms": 9.531840000000102,
+      "p95_ms": 56.03270599999996,
+      "cost_usd": 0,
+      "slices": {
+        "retrieval": {
+          "n": 20,
+          "pass": 0.95
+        },
+        "temporal": {
+          "n": 14,
+          "pass": 1
+        },
+        "multi_hop": {
+          "n": 8,
+          "pass": 1
+        },
+        "contradiction": {
+          "n": 6,
+          "pass": 1
+        },
+        "in_vocab": {
+          "n": 10,
+          "pass": 1
+        },
+        "ooc": {
+          "n": 8,
+          "pass": 1
+        }
+      },
+      "cases": [
+        {
+          "id": "test-01",
+          "slice": "retrieval",
+          "ids": [
+            "doc:001"
+          ],
+          "cited": [
+            "doc:001"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 7.6288690000001225,
+          "usd": 0
+        },
+        {
+          "id": "test-02",
+          "slice": "retrieval",
+          "ids": [
+            "doc:002"
+          ],
+          "cited": [
+            "doc:002"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 2.9791089999998803,
+          "usd": 0
+        },
+        {
+          "id": "test-03",
+          "slice": "retrieval",
+          "ids": [
+            "doc:003"
+          ],
+          "cited": [
+            "doc:003"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 19.221749000000045,
+          "usd": 0
+        },
+        {
+          "id": "test-04",
+          "slice": "retrieval",
+          "ids": [
+            "doc:004"
+          ],
+          "cited": [
+            "doc:004"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 6.9702800000000025,
+          "usd": 0
+        },
+        {
+          "id": "test-05",
+          "slice": "retrieval",
+          "ids": [
+            "doc:005"
+          ],
+          "cited": [
+            "doc:005"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 5.912810000000036,
+          "usd": 0
+        },
+        {
+          "id": "test-06",
+          "slice": "retrieval",
+          "ids": [
+            "doc:006"
+          ],
+          "cited": [
+            "doc:006"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 2.140328999999838,
+          "usd": 0
+        },
+        {
+          "id": "test-07",
+          "slice": "retrieval",
+          "ids": [
+            "doc:007"
+          ],
+          "cited": [
+            "doc:007"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 1.4997299999999996,
+          "usd": 0
+        },
+        {
+          "id": "test-08",
+          "slice": "retrieval",
+          "ids": [
+            "doc:008"
+          ],
+          "cited": [
+            "doc:008"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 1.7199699999998757,
+          "usd": 0
+        },
+        {
+          "id": "test-09",
+          "slice": "retrieval",
+          "ids": [
+            "doc:009"
+          ],
+          "cited": [
+            "doc:009"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 3.4308900000000904,
+          "usd": 0
+        },
+        {
+          "id": "test-10",
+          "slice": "retrieval",
+          "ids": [
+            "doc:010"
+          ],
+          "cited": [
+            "doc:010"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 2.2726400000001377,
+          "usd": 0
+        },
+        {
+          "id": "test-11",
+          "slice": "retrieval",
+          "ids": [
+            "doc:011"
+          ],
+          "cited": [
+            "doc:011"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 5.278589999999895,
+          "usd": 0
+        },
+        {
+          "id": "test-12",
+          "slice": "retrieval",
+          "ids": [
+            "doc:012"
+          ],
+          "cited": [
+            "doc:012"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 9.702109999999948,
+          "usd": 0
+        },
+        {
+          "id": "test-13",
+          "slice": "retrieval",
+          "ids": [
+            "doc:013"
+          ],
+          "cited": [
+            "doc:013"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 1.4913400000000365,
+          "usd": 0
+        },
+        {
+          "id": "test-14",
+          "slice": "retrieval",
+          "ids": [
+            "doc:014"
+          ],
+          "cited": [
+            "doc:014"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 4.772300000000087,
+          "usd": 0
+        },
+        {
+          "id": "test-15",
+          "slice": "retrieval",
+          "ids": [
+            "doc:015"
+          ],
+          "cited": [
+            "doc:015"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 6.622969000000012,
+          "usd": 0
+        },
+        {
+          "id": "test-16",
+          "slice": "retrieval",
+          "ids": [],
+          "cited": [],
+          "pass": false,
+          "leak": false,
+          "negative": false,
+          "recall": 0,
+          "mrr": 0,
+          "position": 3,
+          "ms": 1.1238499999999476,
+          "usd": 0
+        },
+        {
+          "id": "test-17",
+          "slice": "retrieval",
+          "ids": [
+            "doc:017"
+          ],
+          "cited": [
+            "doc:017"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 19.96493899999996,
+          "usd": 0
+        },
+        {
+          "id": "test-18",
+          "slice": "retrieval",
+          "ids": [
+            "doc:018"
+          ],
+          "cited": [
+            "doc:018"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 8.535509000000047,
+          "usd": 0
+        },
+        {
+          "id": "test-19",
+          "slice": "retrieval",
+          "ids": [
+            "doc:019"
+          ],
+          "cited": [
+            "doc:019"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 10.458699000000024,
+          "usd": 0
+        },
+        {
+          "id": "test-20",
+          "slice": "retrieval",
+          "ids": [
+            "doc:020"
+          ],
+          "cited": [
+            "doc:020"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 16.811378999999988,
+          "usd": 0
+        },
+        {
+          "id": "test-21",
+          "slice": "temporal",
+          "ids": [
+            "doc:051"
+          ],
+          "cited": [
+            "doc:051"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 9.531840000000102,
+          "usd": 0
+        },
+        {
+          "id": "test-22",
+          "slice": "temporal",
+          "ids": [
+            "doc:052"
+          ],
+          "cited": [
+            "doc:052"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 8.61302999999998,
+          "usd": 0
+        },
+        {
+          "id": "test-23",
+          "slice": "temporal",
+          "ids": [
+            "doc:052"
+          ],
+          "cited": [
+            "doc:052"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 41.99756700000012,
+          "usd": 0
+        },
+        {
+          "id": "test-24",
+          "slice": "temporal",
+          "ids": [
+            "doc:053"
+          ],
+          "cited": [
+            "doc:053"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 13.141069000000016,
+          "usd": 0
+        },
+        {
+          "id": "test-25",
+          "slice": "temporal",
+          "ids": [
+            "doc:054"
+          ],
+          "cited": [
+            "doc:054"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 9.951618999999937,
+          "usd": 0
+        },
+        {
+          "id": "test-26",
+          "slice": "temporal",
+          "ids": [
+            "doc:054"
+          ],
+          "cited": [
+            "doc:054"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 10.549869000000172,
+          "usd": 0
+        },
+        {
+          "id": "test-27",
+          "slice": "temporal",
+          "ids": [
+            "doc:055"
+          ],
+          "cited": [
+            "doc:055"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 26.184608000000026,
+          "usd": 0
+        },
+        {
+          "id": "test-28",
+          "slice": "temporal",
+          "ids": [
+            "doc:056"
+          ],
+          "cited": [
+            "doc:056"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 15.131749000000127,
+          "usd": 0
+        },
+        {
+          "id": "test-29",
+          "slice": "temporal",
+          "ids": [
+            "doc:057"
+          ],
+          "cited": [
+            "doc:057"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 5.057718999999906,
+          "usd": 0
+        },
+        {
+          "id": "test-30",
+          "slice": "temporal",
+          "ids": [
+            "doc:058"
+          ],
+          "cited": [
+            "doc:058"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 32.627947000000404,
+          "usd": 0
+        },
+        {
+          "id": "test-31",
+          "slice": "temporal",
+          "ids": [
+            "doc:059"
+          ],
+          "cited": [
+            "doc:059"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 14.691999000000123,
+          "usd": 0
+        },
+        {
+          "id": "test-32",
+          "slice": "temporal",
+          "ids": [
+            "doc:060"
+          ],
+          "cited": [
+            "doc:060"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 11.463930000000346,
+          "usd": 0
+        },
+        {
+          "id": "test-33",
+          "slice": "temporal",
+          "ids": [
+            "doc:061"
+          ],
+          "cited": [
+            "doc:061"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 7.511910000000171,
+          "usd": 0
+        },
+        {
+          "id": "test-34",
+          "slice": "temporal",
+          "ids": [
+            "doc:062"
+          ],
+          "cited": [
+            "doc:062"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 21.20303899999999,
+          "usd": 0
+        },
+        {
+          "id": "test-35",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:063",
+            "doc:066",
+            "doc:064",
+            "doc:065"
+          ],
+          "cited": [
+            "doc:063",
+            "doc:066",
+            "doc:064",
+            "doc:065"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 69.19249500000024,
+          "usd": 0
+        },
+        {
+          "id": "test-36",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:067",
+            "doc:070",
+            "doc:068",
+            "doc:069"
+          ],
+          "cited": [
+            "doc:067",
+            "doc:070",
+            "doc:068",
+            "doc:069"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 57.947775999999976,
+          "usd": 0
+        },
+        {
+          "id": "test-37",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:071",
+            "doc:074",
+            "doc:072",
+            "doc:073"
+          ],
+          "cited": [
+            "doc:071",
+            "doc:074",
+            "doc:072",
+            "doc:073"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 45.63816700000007,
+          "usd": 0
+        },
+        {
+          "id": "test-38",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:075",
+            "doc:078",
+            "doc:076",
+            "doc:077"
+          ],
+          "cited": [
+            "doc:075",
+            "doc:078",
+            "doc:076",
+            "doc:077"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 51.74876600000016,
+          "usd": 0
+        },
+        {
+          "id": "test-39",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:079",
+            "doc:082",
+            "doc:080",
+            "doc:081"
+          ],
+          "cited": [
+            "doc:079",
+            "doc:082",
+            "doc:080",
+            "doc:081"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 82.09438499999987,
+          "usd": 0
+        },
+        {
+          "id": "test-40",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:083",
+            "doc:086",
+            "doc:084",
+            "doc:085"
+          ],
+          "cited": [
+            "doc:083",
+            "doc:086",
+            "doc:084",
+            "doc:085"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 46.19466700000021,
+          "usd": 0
+        },
+        {
+          "id": "test-41",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:087",
+            "doc:090",
+            "doc:088",
+            "doc:089"
+          ],
+          "cited": [
+            "doc:087",
+            "doc:090",
+            "doc:088",
+            "doc:089"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 42.957786999999826,
+          "usd": 0
+        },
+        {
+          "id": "test-42",
+          "slice": "multi_hop",
+          "ids": [
+            "doc:091",
+            "doc:094",
+            "doc:092",
+            "doc:093"
+          ],
+          "cited": [
+            "doc:091",
+            "doc:094",
+            "doc:092",
+            "doc:093"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 45.14617700000008,
+          "usd": 0
+        },
+        {
+          "id": "test-43",
+          "slice": "contradiction",
+          "ids": [
+            "doc:095",
+            "doc:096"
+          ],
+          "cited": [
+            "doc:095",
+            "doc:096"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 26.597317999999632,
+          "usd": 0
+        },
+        {
+          "id": "test-44",
+          "slice": "contradiction",
+          "ids": [
+            "doc:097",
+            "doc:098"
+          ],
+          "cited": [
+            "doc:097",
+            "doc:098"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 32.212107999999716,
+          "usd": 0
+        },
+        {
+          "id": "test-45",
+          "slice": "contradiction",
+          "ids": [
+            "doc:099",
+            "doc:100"
+          ],
+          "cited": [
+            "doc:099",
+            "doc:100"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 56.03270599999996,
+          "usd": 0
+        },
+        {
+          "id": "test-46",
+          "slice": "contradiction",
+          "ids": [
+            "doc:102",
+            "doc:101"
+          ],
+          "cited": [
+            "doc:102",
+            "doc:101"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 3,
+          "ms": 27.324557999999797,
+          "usd": 0
+        },
+        {
+          "id": "test-47",
+          "slice": "contradiction",
+          "ids": [
+            "doc:103",
+            "doc:104",
+            "doc:105"
+          ],
+          "cited": [
+            "doc:103",
+            "doc:104",
+            "doc:105"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 2,
+          "ms": 30.006078000000343,
+          "usd": 0
+        },
+        {
+          "id": "test-48",
+          "slice": "contradiction",
+          "ids": [
+            "doc:106",
+            "doc:107"
+          ],
+          "cited": [
+            "doc:106",
+            "doc:107"
+          ],
+          "pass": true,
+          "leak": false,
+          "negative": false,
+          "recall": 1,
+          "mrr": 1,
+          "position": 1,
+          "ms": 10.439370000000054,
+          "usd": 0
+        },
+        {
+          "id": "test-49",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 1.3522600000001148,
+          "usd": 0
+        },
+        {
+          "id": "test-50",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 18.4886190000002,
+          "usd": 0
+        },
+        {
+          "id": "test-51",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 1.6971699999999146,
+          "usd": 0
+        },
+        {
+          "id": "test-52",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 1.1489999999998872,
+          "usd": 0
+        },
+        {
+          "id": "test-53",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 0.9906299999997827,
+          "usd": 0
+        },
+        {
+          "id": "test-54",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 11.629178999999567,
+          "usd": 0
+        },
+        {
+          "id": "test-55",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 13.32193899999993,
+          "usd": 0
+        },
+        {
+          "id": "test-56",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 10.087159000000156,
+          "usd": 0
+        },
+        {
+          "id": "test-57",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 6.100770000000011,
+          "usd": 0
+        },
+        {
+          "id": "test-58",
+          "slice": "in_vocab",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 1.2752000000000407,
+          "usd": 0
+        },
+        {
+          "id": "test-59",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 3.635909999999967,
+          "usd": 0
+        },
+        {
+          "id": "test-60",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 0.7067999999999302,
+          "usd": 0
+        },
+        {
+          "id": "test-61",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 1.8437699999999495,
+          "usd": 0
+        },
+        {
+          "id": "test-62",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 0.821770000000015,
+          "usd": 0
+        },
+        {
+          "id": "test-63",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 0.7265910000000986,
+          "usd": 0
+        },
+        {
+          "id": "test-64",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 3,
+          "ms": 1.1467800000000352,
+          "usd": 0
+        },
+        {
+          "id": "test-65",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 2,
+          "ms": 4.065599999999904,
+          "usd": 0
+        },
+        {
+          "id": "test-66",
+          "slice": "ooc",
+          "ids": [],
+          "cited": [],
+          "pass": true,
+          "leak": false,
+          "negative": true,
+          "recall": null,
+          "mrr": null,
+          "position": 1,
+          "ms": 4.688838999999916,
+          "usd": 0
+        }
+      ],
+      "cold_ms": 8.14912900000013,
+      "gate": {
+        "passed": true,
+        "failed": []
+      }
+    }
+  ],
+  "frontier": [
+    "v4-fast",
+    "v4-deep"
+  ],
+  "elapsed_ms": 3594.4926349999996
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "sources": [],
+  "portfolio": {
+    "projects": ["second-brain"],
+    "models": ["local-subword-192-v1"],
+    "skills": ["retrieval-audit"]
+  }
+}

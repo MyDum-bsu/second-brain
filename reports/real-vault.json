@@ -1,0 +1,662 @@
+{
+  "label": "REAL VAULT READ-ONLY",
+  "migration": {
+    "posts": 165755,
+    "comments": 10326,
+    "cards": 4694,
+    "vectors": 101671,
+    "unversioned_vectors": 0,
+    "observed_revisions": 1,
+    "excluded": {
+      "posts": 14334,
+      "comments": 649,
+      "cards": 110,
+      "links": 3,
+      "vectors": 93
+    },
+    "fts": {
+      "verified": true,
+      "segments": 1
+    }
+  },
+  "split": "heldout",
+  "sha256": "ad0cf6d9b2408f852d971b123e6b6a1e5dba11a3b01726997c7507698e6f9fc6",
+  "rounds": 3,
+  "as_of": "2026-12-12T13:37:26.219Z",
+  "vectors": 80,
+  "telemetry_unchanged": true,
+  "arms": [
+    {
+      "name": "v3",
+      "n": 80,
+      "positives": 70,
+      "pass": 0.65,
+      "recall_at_5": 0.714286,
+      "mrr_at_5": 0.619048,
+      "ndcg_at_5": 0.598544,
+      "temporal": null,
+      "contradiction": null,
+      "multi_hop": 0.2,
+      "abstention": 0.6,
+      "in_vocab": 0.2,
+      "ooc": 1,
+      "forbidden_leak": 0,
+      "p50_ms": 692.1754000000074,
+      "p95_ms": 2534.580477999989,
+      "cold_ms": 11767.669763999991,
+      "cost_usd": 0,
+      "slices": {
+        "vague_owner_intent": {
+          "n": 10,
+          "pass": 0.2,
+          "metric": "strict_recall_at_5"
+        },
+        "crosslang_paraphrase": {
+          "n": 10,
+          "pass": 0.4,
+          "metric": "strict_recall_at_5"
+        },
+        "shad_video_lectures": {
+          "n": 10,
+          "pass": 1,
+          "metric": "strict_recall_at_5"
+        },
+        "shad_open_code_repos": {
+          "n": 10,
+          "pass": 0.9,
+          "metric": "strict_recall_at_5"
+        },
+        "yandex_handbook_theory": {
+          "n": 10,
+          "pass": 0.9,
+          "metric": "strict_recall_at_5"
+        },
+        "multi_hop_synthesis": {
+          "n": 10,
+          "pass": 0.2,
+          "metric": "multi_hop_all_found"
+        },
+        "temporal_and_contradiction": {
+          "n": 10,
+          "pass": 1,
+          "metric": "pass_rate"
+        },
+        "semantic_hard_negatives": {
+          "n": 10,
+          "pass": 0.6,
+          "metric": "abstention_all"
+        }
+      },
+      "paired": {
+        "strict_recall_at_5": {
+          "n": 70,
+          "meanA": 0.714286,
+          "meanB": 0.714286,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "strict_mrr": {
+          "n": 70,
+          "meanA": 0.619048,
+          "meanB": 0.619048,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "strict_ndcg_at_5": {
+          "n": 70,
+          "meanA": 0.598544,
+          "meanB": 0.598544,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "multi_hop_all_found": {
+          "n": 10,
+          "meanA": 0.2,
+          "meanB": 0.2,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "abstention_all": {
+          "n": 10,
+          "meanA": 0.6,
+          "meanB": 0.6,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "abstention_in_vocab_false_premise": {
+          "n": 5,
+          "meanA": 0.2,
+          "meanB": 0.2,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "abstention_out_of_corpus": {
+          "n": 5,
+          "meanA": 1,
+          "meanB": 1,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "forbidden_leak_rate": {
+          "n": 70,
+          "meanA": 0,
+          "meanB": 0,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "dup_at_5": {
+          "n": 70,
+          "meanA": 0,
+          "meanB": 0,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "overall_pass_rate": {
+          "n": 80,
+          "meanA": 0.65,
+          "meanB": 0.65,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        }
+      },
+      "gate": {
+        "passed": true,
+        "failed": []
+      }
+    },
+    {
+      "name": "v4-fast",
+      "n": 80,
+      "positives": 70,
+      "pass": 0.725,
+      "recall_at_5": 0.742857,
+      "mrr_at_5": 0.65119,
+      "ndcg_at_5": 0.641292,
+      "temporal": null,
+      "contradiction": null,
+      "multi_hop": 0.2,
+      "abstention": 1,
+      "in_vocab": 1,
+      "ooc": 1,
+      "forbidden_leak": 0,
+      "p50_ms": 169.20641199999955,
+      "p95_ms": 593.7088809999987,
+      "cold_ms": 4056.5187029999797,
+      "cost_usd": 0,
+      "slices": {
+        "vague_owner_intent": {
+          "n": 10,
+          "pass": 0.2,
+          "metric": "strict_recall_at_5"
+        },
+        "crosslang_paraphrase": {
+          "n": 10,
+          "pass": 0.4,
+          "metric": "strict_recall_at_5"
+        },
+        "shad_video_lectures": {
+          "n": 10,
+          "pass": 1,
+          "metric": "strict_recall_at_5"
+        },
+        "shad_open_code_repos": {
+          "n": 10,
+          "pass": 1,
+          "metric": "strict_recall_at_5"
+        },
+        "yandex_handbook_theory": {
+          "n": 10,
+          "pass": 1,
+          "metric": "strict_recall_at_5"
+        },
+        "multi_hop_synthesis": {
+          "n": 10,
+          "pass": 0.2,
+          "metric": "multi_hop_all_found"
+        },
+        "temporal_and_contradiction": {
+          "n": 10,
+          "pass": 1,
+          "metric": "pass_rate"
+        },
+        "semantic_hard_negatives": {
+          "n": 10,
+          "pass": 1,
+          "metric": "abstention_all"
+        }
+      },
+      "paired": {
+        "strict_recall_at_5": {
+          "n": 70,
+          "meanA": 0.714286,
+          "meanB": 0.742857,
+          "delta": 0.028571,
+          "pValue": 0.50465,
+          "pValueGreater": 0.250775,
+          "significant05": false,
+          "nonZeroDiffs": 2,
+          "ci95": [
+            0,
+            0.071429
+          ]
+        },
+        "strict_mrr": {
+          "n": 70,
+          "meanA": 0.619048,
+          "meanB": 0.65119,
+          "delta": 0.032143,
+          "pValue": 0.331267,
+          "pValueGreater": 0.169783,
+          "significant05": false,
+          "nonZeroDiffs": 17,
+          "ci95": [
+            -0.030952,
+            0.094048
+          ]
+        },
+        "strict_ndcg_at_5": {
+          "n": 70,
+          "meanA": 0.598544,
+          "meanB": 0.641292,
+          "delta": 0.042748,
+          "pValue": 0.062994,
+          "pValueGreater": 0.030697,
+          "significant05": false,
+          "nonZeroDiffs": 21,
+          "ci95": [
+            0.000241,
+            0.087303
+          ]
+        },
+        "multi_hop_all_found": {
+          "n": 10,
+          "meanA": 0.2,
+          "meanB": 0.2,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "abstention_all": {
+          "n": 10,
+          "meanA": 0.6,
+          "meanB": 1,
+          "delta": 0.4,
+          "pValue": 0.119588,
+          "pValueGreater": 0.060294,
+          "significant05": false,
+          "nonZeroDiffs": 4,
+          "ci95": [
+            0.1,
+            0.7
+          ]
+        },
+        "abstention_in_vocab_false_premise": {
+          "n": 5,
+          "meanA": 0.2,
+          "meanB": 1,
+          "delta": 0.8,
+          "pValue": 0.119588,
+          "pValueGreater": 0.060294,
+          "significant05": false,
+          "nonZeroDiffs": 4,
+          "ci95": [
+            0.4,
+            1
+          ]
+        },
+        "abstention_out_of_corpus": {
+          "n": 5,
+          "meanA": 1,
+          "meanB": 1,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "forbidden_leak_rate": {
+          "n": 70,
+          "meanA": 0,
+          "meanB": 0,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "dup_at_5": {
+          "n": 70,
+          "meanA": 0,
+          "meanB": 0,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "overall_pass_rate": {
+          "n": 80,
+          "meanA": 0.65,
+          "meanB": 0.725,
+          "delta": 0.075,
+          "pValue": 0.031997,
+          "pValueGreater": 0.015898,
+          "significant05": true,
+          "nonZeroDiffs": 6,
+          "ci95": [
+            0.025,
+            0.1375
+          ]
+        }
+      },
+      "gate": {
+        "passed": true,
+        "failed": []
+      }
+    },
+    {
+      "name": "v4-deep",
+      "n": 80,
+      "positives": 70,
+      "pass": 0.725,
+      "recall_at_5": 0.742857,
+      "mrr_at_5": 0.65119,
+      "ndcg_at_5": 0.641292,
+      "temporal": null,
+      "contradiction": null,
+      "multi_hop": 0.2,
+      "abstention": 1,
+      "in_vocab": 1,
+      "ooc": 1,
+      "forbidden_leak": 0,
+      "p50_ms": 268.1067499999772,
+      "p95_ms": 825.7101249999832,
+      "cold_ms": 108.85636699997121,
+      "cost_usd": 0,
+      "slices": {
+        "vague_owner_intent": {
+          "n": 10,
+          "pass": 0.2,
+          "metric": "strict_recall_at_5"
+        },
+        "crosslang_paraphrase": {
+          "n": 10,
+          "pass": 0.4,
+          "metric": "strict_recall_at_5"
+        },
+        "shad_video_lectures": {
+          "n": 10,
+          "pass": 1,
+          "metric": "strict_recall_at_5"
+        },
+        "shad_open_code_repos": {
+          "n": 10,
+          "pass": 1,
+          "metric": "strict_recall_at_5"
+        },
+        "yandex_handbook_theory": {
+          "n": 10,
+          "pass": 1,
+          "metric": "strict_recall_at_5"
+        },
+        "multi_hop_synthesis": {
+          "n": 10,
+          "pass": 0.2,
+          "metric": "multi_hop_all_found"
+        },
+        "temporal_and_contradiction": {
+          "n": 10,
+          "pass": 1,
+          "metric": "pass_rate"
+        },
+        "semantic_hard_negatives": {
+          "n": 10,
+          "pass": 1,
+          "metric": "abstention_all"
+        }
+      },
+      "paired": {
+        "strict_recall_at_5": {
+          "n": 70,
+          "meanA": 0.714286,
+          "meanB": 0.742857,
+          "delta": 0.028571,
+          "pValue": 0.50465,
+          "pValueGreater": 0.250775,
+          "significant05": false,
+          "nonZeroDiffs": 2,
+          "ci95": [
+            0,
+            0.071429
+          ]
+        },
+        "strict_mrr": {
+          "n": 70,
+          "meanA": 0.619048,
+          "meanB": 0.65119,
+          "delta": 0.032143,
+          "pValue": 0.331267,
+          "pValueGreater": 0.169783,
+          "significant05": false,
+          "nonZeroDiffs": 17,
+          "ci95": [
+            -0.030952,
+            0.094048
+          ]
+        },
+        "strict_ndcg_at_5": {
+          "n": 70,
+          "meanA": 0.598544,
+          "meanB": 0.641292,
+          "delta": 0.042748,
+          "pValue": 0.062994,
+          "pValueGreater": 0.030697,
+          "significant05": false,
+          "nonZeroDiffs": 21,
+          "ci95": [
+            0.000241,
+            0.087303
+          ]
+        },
+        "multi_hop_all_found": {
+          "n": 10,
+          "meanA": 0.2,
+          "meanB": 0.2,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "abstention_all": {
+          "n": 10,
+          "meanA": 0.6,
+          "meanB": 1,
+          "delta": 0.4,
+          "pValue": 0.119588,
+          "pValueGreater": 0.060294,
+          "significant05": false,
+          "nonZeroDiffs": 4,
+          "ci95": [
+            0.1,
+            0.7
+          ]
+        },
+        "abstention_in_vocab_false_premise": {
+          "n": 5,
+          "meanA": 0.2,
+          "meanB": 1,
+          "delta": 0.8,
+          "pValue": 0.119588,
+          "pValueGreater": 0.060294,
+          "significant05": false,
+          "nonZeroDiffs": 4,
+          "ci95": [
+            0.4,
+            1
+          ]
+        },
+        "abstention_out_of_corpus": {
+          "n": 5,
+          "meanA": 1,
+          "meanB": 1,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "forbidden_leak_rate": {
+          "n": 70,
+          "meanA": 0,
+          "meanB": 0,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "dup_at_5": {
+          "n": 70,
+          "meanA": 0,
+          "meanB": 0,
+          "delta": 0,
+          "pValue": 1,
+          "pValueGreater": 1,
+          "significant05": false,
+          "nonZeroDiffs": 0,
+          "ci95": [
+            0,
+            0
+          ]
+        },
+        "overall_pass_rate": {
+          "n": 80,
+          "meanA": 0.65,
+          "meanB": 0.725,
+          "delta": 0.075,
+          "pValue": 0.031997,
+          "pValueGreater": 0.015898,
+          "significant05": true,
+          "nonZeroDiffs": 6,
+          "ci95": [
+            0.025,
+            0.1375
+          ]
+        }
+      },
+      "gate": {
+        "passed": true,
+        "failed": []
+      }
+    }
+  ],
+  "frontier": [
+    "v4-fast"
+  ],
+  "development": {
+    "sha256": "04ab58c63e9e52a6c21a99f133982aad2feb2d61bff53100f200b6fb82f1a7b5",
+    "n": 80,
+    "disjoint_evidence": true
+  }
+}

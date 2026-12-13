@@ -1,0 +1,29 @@
+{
+  "name": "second-brain",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "sb": "./bin/sb.mjs",
+    "sb-mcp": "./bin/sb-mcp.mjs",
+    "second-brain": "./bin/sb-mcp.mjs",
+    "tg-vault": "./bin/tg-vault.mjs"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs && npm run --silent bench:synthetic && node scripts/oss-hygiene-check.mjs",
+    "test:mtproto": "python3 -B -m unittest discover -s tests -p 'test_*.py' -v",
+    "test:all": "npm test && npm run test:mtproto",
+    "eval:memory": "node evals/cli.mjs",
+    "backfill:embeddings": "node scripts/backfill-embeddings.mjs",
+    "eval:hygiene": "node evals/cli-hygiene.mjs",
+    "eval:memory-v2": "node evals/cli-v2.mjs",
+    "eval:ablation-e1": "node evals/ablation-e1.mjs",
+    "bench:synthetic": "node evals/run-eval-v4.mjs --synthetic --out .benchmarks/synthetic --check",
+    "smoke:agents": "node integrations/smoke.mjs"
+  },
+  "license": "MIT",
+  "description": "Local four-layer memory with bi-temporal retrieval, MCP and deterministic evaluation",
+  "engines": {
+    "node": "^22.16.0 || >=24.0.0"
+  }
+}

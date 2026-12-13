@@ -1,0 +1,54 @@
+{
+  "rounds": 2,
+  "questions": 80,
+  "sha256": "ad0cf6d9b2408f852d971b123e6b6a1e5dba11a3b01726997c7507698e6f9fc6",
+  "as_of": "2026-12-12T13:37:26.219Z",
+  "arms": {
+    "fast": {
+      "positive_count": 70,
+      "overall_pass_rate": 0.4875,
+      "strict_recall_at_5": 0.442857,
+      "strict_mrr": 0.395238,
+      "strict_ndcg_at_5": 0.378677,
+      "multi_hop_all_found": 0,
+      "abstention_all": 1,
+      "abstention_in_vocab_false_premise": 1,
+      "abstention_out_of_corpus": 1,
+      "forbidden_leak_rate": 0,
+      "errors": 0,
+      "observations": 160,
+      "p50_ms": 229.72344399998838,
+      "p95_ms": 802.0050450000053
+    },
+    "deep": {
+      "positive_count": 70,
+      "overall_pass_rate": 0.45,
+      "strict_recall_at_5": 0.414286,
+      "strict_mrr": 0.372619,
+      "strict_ndcg_at_5": 0.368532,
+      "multi_hop_all_found": 0,
+      "abstention_all": 1,
+      "abstention_in_vocab_false_premise": 1,
+      "abstention_out_of_corpus": 1,
+      "forbidden_leak_rate": 0,
+      "errors": 0,
+      "observations": 160,
+      "p50_ms": 485.92597700000624,
+      "p95_ms": 1575.951473000001
+    }
+  },
+  "transport": "stdio",
+  "project": null,
+  "model": "local-subword-192-v1",
+  "k": 5,
+  "api_usd": 0,
+  "startup": {
+    "load_and_initialize_ms": 26253.749582,
+    "tools_list_ms": 57.816327000000456,
+    "first_offline_abstention_ms": 1026.6044800000018,
+    "stats_ms": 1209.5342509999973,
+    "total": 180775,
+    "tools": 7,
+    "trust": "DATA_ONLY"
+  }
+}

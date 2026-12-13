@@ -1,0 +1,8 @@
+{"id":"dev-01","slice":"retrieval","query":"Cinder delay unit","expected":["doc:045"],"answers":["ticks"],"as_of":"2026-12-01"}
+{"id":"dev-02","slice":"retrieval","query":"Clover delay unit","expected":["doc:046"],"answers":["ticks"],"as_of":"2026-12-01"}
+{"id":"dev-03","slice":"retrieval","query":"Garnet delay unit","expected":["doc:047"],"answers":["ticks"],"as_of":"2026-12-01"}
+{"id":"dev-04","slice":"retrieval","query":"Copper delay unit","expected":["doc:048"],"answers":["ticks"],"as_of":"2026-12-01"}
+{"id":"dev-05","slice":"retrieval","query":"Wren delay unit","expected":["doc:049"],"answers":["ticks"],"as_of":"2026-12-01"}
+{"id":"dev-06","slice":"retrieval","query":"Grove delay unit","expected":["doc:050"],"answers":["ticks"],"as_of":"2026-12-01"}
+{"id":"dev-07","slice":"in_vocab","query":"Wren compaction","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"dev-08","slice":"ooc","query":"seismic geology","expected":[],"answers":[],"as_of":"2026-12-01"}

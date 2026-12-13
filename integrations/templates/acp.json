@@ -1,0 +1,10 @@
+{
+  "mcpServers": [
+    {
+      "name": "second-brain",
+      "command": "{{NODE}}",
+      "args": ["{{SERVER}}", "--db", "{{DB}}", "--project", "{{PROJECT}}"],
+      "env": [{"name": "SB_PROJECTS", "value": "{{PROJECT}}"}, {"name": "SB_PROJECT", "value": "{{PROJECT}}"}]
+    }
+  ]
+}

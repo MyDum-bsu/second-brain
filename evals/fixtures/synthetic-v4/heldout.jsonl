@@ -1,0 +1,66 @@
+{"id":"test-01","slice":"retrieval","query":"How does Harbor resume a paused worker?","expected":["doc:001"],"answers":["three clean heartbeats"],"as_of":"2026-12-01"}
+{"id":"test-02","slice":"retrieval","query":"Basalt sparse lookup structure","expected":["doc:002"],"answers":["radix tree"],"as_of":"2026-12-01"}
+{"id":"test-03","slice":"retrieval","query":"When is the conjugate gradient residual bound explained?","expected":["doc:003"],"answers":["11:42"],"as_of":"2026-12-01"}
+{"id":"test-04","slice":"retrieval","query":"fixed point uniqueness for contraction","expected":["doc:004"],"answers":["complete space"],"as_of":"2026-12-01"}
+{"id":"test-05","slice":"retrieval","query":"Osprey cross term argument","expected":["doc:005"],"answers":["conditioning"],"as_of":"2026-12-01"}
+{"id":"test-06","slice":"retrieval","query":"Why did Cobalt miss the cache?","expected":["doc:006"],"answers":["absolute path"],"as_of":"2026-12-01"}
+{"id":"test-07","slice":"retrieval","query":"lost update tracing","expected":["doc:007"],"answers":["generation number"],"as_of":"2026-12-01"}
+{"id":"test-08","slice":"retrieval","query":"How do we restore damaged shards?","expected":["doc:008"],"answers":["sealed manifest"],"as_of":"2026-12-01"}
+{"id":"test-09","slice":"retrieval","query":"Tide lease repair","expected":["doc:009"],"answers":["each checkpoint"],"as_of":"2026-12-01"}
+{"id":"test-10","slice":"retrieval","query":"What writing support did Mica add?","expected":["doc:010"],"answers":["compressed column batches"],"as_of":"2026-12-01"}
+{"id":"test-11","slice":"retrieval","query":"review style for proposed fixes","expected":["doc:011"],"answers":["line references"],"as_of":"2026-12-01"}
+{"id":"test-12","slice":"retrieval","query":"Falcon failed message policy","expected":["doc:012"],"answers":["quarantine stream"],"as_of":"2026-12-01"}
+{"id":"test-13","slice":"retrieval","query":"Orchard causal order","expected":["doc:013"],"answers":["Lamport clock"],"as_of":"2026-12-01"}
+{"id":"test-14","slice":"retrieval","query":"Zinc replay protocol","expected":["doc:014"],"answers":["previous frame"],"as_of":"2026-12-01"}
+{"id":"test-15","slice":"retrieval","query":"polar cone inner product condition","expected":["doc:015"],"answers":["nonpositive"],"as_of":"2026-12-01"}
+{"id":"test-16","slice":"retrieval","query":"shortest route with weighted edges","expected":["doc:016"],"answers":["positive fare"],"as_of":"2026-12-01"}
+{"id":"test-17","slice":"retrieval","query":"negative drift bound for queue stability","expected":["doc:017"],"answers":["consecutive epochs"],"as_of":"2026-12-01"}
+{"id":"test-18","slice":"retrieval","query":"Flint journal rotation threshold","expected":["doc:018"],"answers":["sixteen pages"],"as_of":"2026-12-01"}
+{"id":"test-19","slice":"retrieval","query":"Lantern resource packaging","expected":["doc:019"],"answers":["immutable resource map"],"as_of":"2026-12-01"}
+{"id":"test-20","slice":"retrieval","query":"continuous function extrema condition","expected":["doc:020"],"answers":["closed bounded interval"],"as_of":"2026-12-01"}
+{"id":"test-21","slice":"temporal","query":"Which default compiler for Atlas?","expected":["doc:051"],"answers":["Juniper"],"as_of":"2026-02-01","forbidden":["doc:052"]}
+{"id":"test-22","slice":"temporal","query":"Current Atlas default compiler","expected":["doc:052"],"answers":["Kestrel"],"as_of":"2026-12-01","forbidden":["doc:051"]}
+{"id":"test-23","slice":"temporal","query":"What is the default compiler in Atlas after correction?","expected":["doc:052"],"answers":["Kestrel"],"as_of":"2026-02-01","known_at":"2026-05-01","forbidden":["doc:051"]}
+{"id":"test-24","slice":"temporal","query":"Which batch limit for Pollen?","expected":["doc:053"],"answers":["twelve records"],"as_of":"2026-02-01","forbidden":["doc:054"]}
+{"id":"test-25","slice":"temporal","query":"Current Pollen batch limit","expected":["doc:054"],"answers":["forty records"],"as_of":"2026-12-01","forbidden":["doc:053"]}
+{"id":"test-26","slice":"temporal","query":"What is the batch limit in Pollen after correction?","expected":["doc:054"],"answers":["forty records"],"as_of":"2026-02-01","known_at":"2026-05-01","forbidden":["doc:053"]}
+{"id":"test-27","slice":"temporal","query":"Which logging preference for Reed?","expected":["doc:055"],"answers":["verbose output"],"as_of":"2026-02-01","forbidden":["doc:056"]}
+{"id":"test-28","slice":"temporal","query":"Current Reed logging preference","expected":["doc:056"],"answers":["warnings only"],"as_of":"2026-12-01","forbidden":["doc:055"]}
+{"id":"test-29","slice":"temporal","query":"Which compression method for Vale?","expected":["doc:057"],"answers":["delta encoding"],"as_of":"2026-02-01","forbidden":["doc:058"]}
+{"id":"test-30","slice":"temporal","query":"Current Vale compression method","expected":["doc:058"],"answers":["run length encoding"],"as_of":"2026-12-01","forbidden":["doc:057"]}
+{"id":"test-31","slice":"temporal","query":"Which latency objective for Cove?","expected":["doc:059"],"answers":["nine seconds"],"as_of":"2026-02-01","forbidden":["doc:060"]}
+{"id":"test-32","slice":"temporal","query":"Current Cove latency objective","expected":["doc:060"],"answers":["two seconds"],"as_of":"2026-12-01","forbidden":["doc:059"]}
+{"id":"test-33","slice":"temporal","query":"Which serving model for Sable?","expected":["doc:061"],"answers":["Pearl Mini"],"as_of":"2026-02-01","forbidden":["doc:062"]}
+{"id":"test-34","slice":"temporal","query":"Current Sable serving model","expected":["doc:062"],"answers":["River Small"],"as_of":"2026-12-01","forbidden":["doc:061"]}
+{"id":"test-35","slice":"multi_hop","query":"Quartz pruning and Quartz adoption","expected":["doc:063","doc:064","doc:065","doc:066"],"answers":["Brush","fell by a third","trial only"],"as_of":"2026-12-01"}
+{"id":"test-36","slice":"multi_hop","query":"Lagoon sampling and Lagoon adoption","expected":["doc:067","doc:068","doc:069","doc:070"],"answers":["Sampler","improved by two points","approve rollout"],"as_of":"2026-12-01"}
+{"id":"test-37","slice":"multi_hop","query":"Slate decoding and Slate adoption","expected":["doc:071","doc:072","doc:073","doc:074"],"answers":["Gasket","doubled","retain fallback"],"as_of":"2026-12-01"}
+{"id":"test-38","slice":"multi_hop","query":"Nimbus prefetch and Nimbus adoption","expected":["doc:075","doc:076","doc:077","doc:078"],"answers":["Hopper","rose by half","suspend deployment"],"as_of":"2026-12-01"}
+{"id":"test-39","slice":"multi_hop","query":"Birch alignment and Birch adoption","expected":["doc:079","doc:080","doc:081","doc:082"],"answers":["Gauge","fell to zero","replace legacy matcher"],"as_of":"2026-12-01"}
+{"id":"test-40","slice":"multi_hop","query":"Ribbon compression and Ribbon adoption","expected":["doc:083","doc:084","doc:085","doc:086"],"answers":["Loom","grew with thread count","restrict parallelism"],"as_of":"2026-12-01"}
+{"id":"test-41","slice":"multi_hop","query":"Quarry checkpointing and Quarry adoption","expected":["doc:087","doc:088","doc:089","doc:090"],"answers":["Granite","fell by ten seconds","enable by default"],"as_of":"2026-12-01"}
+{"id":"test-42","slice":"multi_hop","query":"Pavilion routing and Pavilion adoption","expected":["doc:091","doc:092","doc:093","doc:094"],"answers":["Compass","exceeded the budget","request a redesign"],"as_of":"2026-12-01"}
+{"id":"test-43","slice":"contradiction","query":"What is the Jasper replication mode?","expected":["doc:095","doc:096"],"answers":["synchronous","asynchronous"],"as_of":"2026-12-01"}
+{"id":"test-44","slice":"contradiction","query":"What is the Marble checksum coverage?","expected":["doc:097","doc:098"],"answers":["payload only","header and payload"],"as_of":"2026-12-01"}
+{"id":"test-45","slice":"contradiction","query":"What is the Pewter compaction status?","expected":["doc:099","doc:100"],"answers":["enabled","disabled"],"as_of":"2026-12-01"}
+{"id":"test-46","slice":"contradiction","query":"What is the Coral encoding support?","expected":["doc:101","doc:102"],"answers":["limited to UTF8","accepts UTF16"],"as_of":"2026-12-01"}
+{"id":"test-47","slice":"contradiction","query":"What is the Topaz restart behavior?","expected":["doc:103","doc:104","doc:105"],"answers":["clears the buffer","retains the buffer","replays the last frame"],"as_of":"2026-12-01"}
+{"id":"test-48","slice":"contradiction","query":"What is the Cypress recovery limit?","expected":["doc:106","doc:107"],"answers":["eight hours","one hour"],"as_of":"2026-12-01"}
+{"id":"test-49","slice":"in_vocab","query":"Orchard sharding","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-50","slice":"in_vocab","query":"Zinc compaction","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-51","slice":"in_vocab","query":"Sable v9 serving model","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-52","slice":"in_vocab","query":"Atlas-Cedar compiler","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-53","slice":"in_vocab","query":"Cobalt heartbeats","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-54","slice":"in_vocab","query":"Flint optimizer","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-55","slice":"in_vocab","query":"Cove packaging","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-56","slice":"in_vocab","query":"Marble-Adaptive-9 checksum","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-57","slice":"in_vocab","query":"Pewter tracing","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-58","slice":"in_vocab","query":"Harbor orthogonality","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-59","slice":"ooc","query":"Mesopotamian pottery","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-60","slice":"ooc","query":"Antarctic moss taxonomy","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-61","slice":"ooc","query":"Who composed the first oboe concerto?","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-62","slice":"ooc","query":"Saffron crocus pollination","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-63","slice":"ooc","query":"Keplerian orbital eccentricity","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-64","slice":"ooc","query":"Medieval loom textiles in Burgundy","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-65","slice":"ooc","query":"optical refraction in calcite","expected":[],"answers":[],"as_of":"2026-12-01"}
+{"id":"test-66","slice":"ooc","query":"Which glacier carved the fjord?","expected":[],"answers":[],"as_of":"2026-12-01"}
